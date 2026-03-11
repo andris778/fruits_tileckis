@@ -1,0 +1,13 @@
+CREATE DATABASE fruits;
+USE fruits;
+
+CREATE TABLE fruits(
+id INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+augli VARCHAR(5200) NOT NULL
+);
+
+INSERT INTO fruits
+(augli)
+VALUES
+("Mango"),
+("Persiks");
